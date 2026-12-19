@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+mlruns/
+mlartifacts/
+reports/
+live/
+data/*.csv
+models/*.joblib
+models/metrics.json
+.env
